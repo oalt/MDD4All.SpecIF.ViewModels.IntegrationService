@@ -46,7 +46,7 @@ namespace MDD4All.SpecIF.ViewModels.IntegrationService
             {
                 SpecIfConverter specIfConverter = new SpecIfConverter();
 
-                DataModels.SpecIF specIF = SpecIfFileReaderWriter.ReadDataFromSpecIfFile(TempFileName);
+                DataModels.SpecIF specIF = SpecIfFileReaderWriter.ReadDataFromSpecIfFile<DataModels.SpecIF>(TempFileName);
 
                 if (specIF != null)
                 {
