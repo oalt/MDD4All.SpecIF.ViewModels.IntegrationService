@@ -11,7 +11,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\MDD4All.SpecIF.ServiceDataProvider\MDD4All.SpecIF.ServiceDataProvider.csproj" />
+    <ProjectReference Include="..\..\..\MDD4All.SpecIF.ServiceDataProvider\src\MDD4All.SpecIF.ServiceDataProvvider\MDD4All.SpecIF.ServiceDataProvider-dev.csproj" />
   </ItemGroup>
 
 </Project>
